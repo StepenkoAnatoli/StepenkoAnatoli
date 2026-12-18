@@ -1,6 +1,7 @@
 {
   "user": "StepenkoAnatoli",
   "displayName": "Anatoli Stepenko",
+  "bannerImage": "assets/banner-art.jpg",
   "tagline": "I build AI tools that check their facts, ask before they act and waste fewer tokens.",
   "exclude": ["StepenkoAnatoli"],
   "cardsPerRow": 4,

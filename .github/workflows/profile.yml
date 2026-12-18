@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - profile.config.json
+      - assets/banner-art.jpg
       - scripts/build-profile.mjs
       - .github/workflows/profile.yml
 

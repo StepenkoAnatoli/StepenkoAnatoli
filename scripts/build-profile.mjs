@@ -250,11 +250,26 @@ const stats = [
   `${data.mergedPrCount} merged PRs`,
 ].filter(Boolean);
 
+// The picture on the banner's right side: a file from the repo (config.bannerImage),
+// falling back to the GitHub avatar if the file is missing.
+async function bannerPicture() {
+  if (config.bannerImage) {
+    try {
+      const file = await readFile(join(root, config.bannerImage));
+      const type = /\.png$/i.test(config.bannerImage) ? 'image/png' : 'image/jpeg';
+      return { type, base64: file.toString('base64') };
+    } catch {
+      console.warn(`bannerImage ${config.bannerImage} not found, using the avatar`);
+    }
+  }
+  return data.avatar;
+}
+
 const assets = join(root, 'assets');
 await mkdir(assets, { recursive: true });
 await writeFile(join(assets, 'now-streaming.svg'), bannerSvg({
   name: config.displayName || data.user.name || data.user.login,
-  stats, tagline: config.tagline, avatar: data.avatar, updated,
+  stats, tagline: config.tagline, avatar: await bannerPicture(), updated,
 }));
 for (const [kind, row] of [['continue', continueRow], ['top', topRow]]) {
   const taken = new Set();
