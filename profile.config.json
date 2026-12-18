@@ -1,0 +1,25 @@
+{
+  "user": "StepenkoAnatoli",
+  "displayName": "Anatoli Stepenko",
+  "bannerImage": "assets/banner-art.jpg",
+  "tagline": "I build AI tools that check their facts, ask before they act and waste fewer tokens.",
+  "exclude": ["StepenkoAnatoli"],
+  "cardsPerRow": 4,
+  "mergedPrs": 6,
+  "blurbs": {
+    "AIdealAI": "A local AI you put in charge of a fictional world",
+    "VideoStar": "Plans, scores and finishes short films",
+    "Ideal-Umbrella": "Fewer wasted tokens for coding agents",
+    "Holdshort": "Picks the right model for each coding task",
+    "Fetchproof": "Research first, build second",
+    "WindowRunner": "Local coding agent for Windows, you approve each step",
+    "MoonAliza": "Windows coding assistant with reviewed edits",
+    "AI-Quality-Discipline": "Quality standards that AI agents can prove",
+    "Break-Test-Skill": "Finds how a build or test suite breaks",
+    "automation-samples": "Finished automation jobs with tests and reports",
+    "Agent": "Research notes on agent systems",
+    "blog": "Posts about AI agents that prove their facts",
+    "PiggleXO": "Business ideas, investigated and tested",
+    "SkillsMDs": "My skill prompts for coding agents"
+  }
+}
