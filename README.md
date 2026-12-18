@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 619 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 620 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Ideal-Umbrella"><img src="assets/continue-1.svg" width="200" alt="Ideal-Umbrella: Fewer wasted tokens for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-2.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-1.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/Ideal-Umbrella"><img src="assets/continue-2.svg" width="200" alt="Ideal-Umbrella: Fewer wasted tokens for coding agents"></a>
 <a href="https://github.com/StepenkoAnatoli/AIdealAI"><img src="assets/continue-3.svg" width="200" alt="AIdealAI: A local AI you put in charge of a fictional world"></a>
-<a href="https://github.com/StepenkoAnatoli/WindowRunner"><img src="assets/continue-4.svg" width="200" alt="WindowRunner: Local coding agent for Windows, you approve each step"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-4.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
