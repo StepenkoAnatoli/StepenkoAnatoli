@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 620 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 628 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
 <a href="https://github.com/StepenkoAnatoli/Ideal-Umbrella"><img src="assets/continue-1.svg" width="200" alt="Ideal-Umbrella: Fewer wasted tokens for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/AIdealAI"><img src="assets/continue-2.svg" width="200" alt="AIdealAI: A local AI you put in charge of a fictional world"></a>
-<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-3.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-4.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
+<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-2.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-3.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-4.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [AIdealAI 0.005 · Train chat and World adapters and simulate household finances](https://github.com/StepenkoAnatoli/AIdealAI/pull/5) · AIdealAI · 18 Dec
-- [Village model: shrink the shared buffer to 26 meals](https://github.com/StepenkoAnatoli/AIdealAI/pull/3) · AIdealAI · 18 Dec
-- [AIdealAI 0.004 · Trained goal adapter and five-year civilization forecasts](https://github.com/StepenkoAnatoli/AIdealAI/pull/2) · AIdealAI · 18 Dec
-- [AIdealAI 0.003 · Playable scenarios, Android preview and six-model benchmark](https://github.com/StepenkoAnatoli/AIdealAI/pull/1) · AIdealAI · 18 Dec
-- [docs(heldout): provider data terms checked; Arena not approvable](https://github.com/StepenkoAnatoli/Holdshort/pull/146) · Holdshort · 17 Dec
-- [Gate checks and tools work under an ASCII locale (C locale, UTF-8 mode off)](https://github.com/StepenkoAnatoli/Holdshort/pull/203) · Holdshort · 16 Dec
+- [Short working rules for coding agents](https://github.com/StepenkoAnatoli/VideoStar/pull/34) · VideoStar · 20 Dec
+- [Short working rules for coding agents](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/44) · Ideal-Umbrella · 20 Dec
+- [Add opt-in retry guard for repeated failing shell commands](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/47) · Ideal-Umbrella · 20 Dec
+- [Add re-read guard, re-read count and MCP server report](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/46) · Ideal-Umbrella · 20 Dec
+- [strict canary: retry reads on 5xx/transport; an outage exits 3 (stacked on #202)](https://github.com/StepenkoAnatoli/Holdshort/pull/237) · Holdshort · 19 Dec
+- [Add a from-scratch language model](https://github.com/StepenkoAnatoli/AIdealAI/pull/14) · AIdealAI · 19 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
