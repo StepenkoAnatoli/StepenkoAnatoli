@@ -51,6 +51,6 @@ A few projects stay private while I build them.
 
 I take on fixed-price automation jobs for small businesses: messy files into clean tables, web data into spreadsheets, repetitive work into a script you own. [automation-samples](https://github.com/StepenkoAnatoli/automation-samples) shows what a finished job looks like.
 
-[Blog](https://stepenkoanatoli.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/anatoli-stepenko-1467b7435/)
+[X (@MisSolutionqiem)](https://x.com/MisSolutionqiem) · [Blog](https://stepenkoanatoli.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/anatoli-stepenko-1467b7435/)
 
 <sub>The banner, rows and merged list rebuild every day from public GitHub data with [scripts/build-profile.mjs](scripts/build-profile.mjs).</sub>
