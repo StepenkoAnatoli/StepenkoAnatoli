@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 628 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 639 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Ideal-Umbrella"><img src="assets/continue-1.svg" width="200" alt="Ideal-Umbrella: Fewer wasted tokens for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-2.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-3.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-4.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-1.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-2.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-3.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/MoonAliza"><img src="assets/continue-4.svg" width="200" alt="MoonAliza: Windows coding assistant with reviewed edits"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [Short working rules for coding agents](https://github.com/StepenkoAnatoli/VideoStar/pull/34) · VideoStar · 20 Dec
-- [Short working rules for coding agents](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/44) · Ideal-Umbrella · 20 Dec
-- [Add opt-in retry guard for repeated failing shell commands](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/47) · Ideal-Umbrella · 20 Dec
-- [Add re-read guard, re-read count and MCP server report](https://github.com/StepenkoAnatoli/Ideal-Umbrella/pull/46) · Ideal-Umbrella · 20 Dec
-- [strict canary: retry reads on 5xx/transport; an outage exits 3 (stacked on #202)](https://github.com/StepenkoAnatoli/Holdshort/pull/237) · Holdshort · 19 Dec
-- [Add a from-scratch language model](https://github.com/StepenkoAnatoli/AIdealAI/pull/14) · AIdealAI · 19 Dec
+- [fault mutants: the audit wraps tempfile's own alias of shutil.rmtree (r44\_f4 on Ubuntu's Python)](https://github.com/StepenkoAnatoli/Holdshort/pull/303) · Holdshort · 21 Dec
+- [Clear also stops Whisper mid-transcription](https://github.com/StepenkoAnatoli/Aidal/pull/16) · Aidal · 21 Dec
+- [pr-review-loop: resolve fixed Codex threads before merging](https://github.com/StepenkoAnatoli/SkillsMDs/pull/7) · SkillsMDs · 20 Dec
+- [grok mutants: importing the mutant tool runs nothing (a \_\_main\_\_ guard)](https://github.com/StepenkoAnatoli/Holdshort/pull/297) · Holdshort · 20 Dec
+- [test\_pr\_overlap: raw-byte names under Latin-1, guarded in CI](https://github.com/StepenkoAnatoli/Holdshort/pull/290) · Holdshort · 20 Dec
+- [pr-review-loop: Codex review, then break-test, then merge](https://github.com/StepenkoAnatoli/SkillsMDs/pull/6) · SkillsMDs · 20 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
