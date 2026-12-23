@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 28 public repos · Python · ★ 10 · 642 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 654 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-1.svg" width="200" alt="Aidal: Perfect world?"></a>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-2.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-3.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-4.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/TrainBarbaricWay"><img src="assets/continue-1.svg" width="200" alt="TrainBarbaricWay: I want to come up with a way to train my model to 1B and more with cost efficient way instead of spending the millions that I don&#39;t have on GPU power."></a>
+<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-2.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-3.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-4.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [fault mutants: tempfile's NamedTemporaryFile unlink is the wrapped call too](https://github.com/StepenkoAnatoli/Holdshort/pull/309) · Holdshort · 21 Dec
-- [VideoStar V40 · Code-first studio and the Holdshort short](https://github.com/StepenkoAnatoli/VideoStar/pull/32) · VideoStar · 21 Dec
-- [ci: gate-older-toolchain builds and asserts Git 2.34.1](https://github.com/StepenkoAnatoli/Holdshort/pull/293) · Holdshort · 21 Dec
-- [fault mutants: the audit wraps tempfile's own alias of shutil.rmtree (r44\_f4 on Ubuntu's Python)](https://github.com/StepenkoAnatoli/Holdshort/pull/303) · Holdshort · 21 Dec
-- [Clear also stops Whisper mid-transcription](https://github.com/StepenkoAnatoli/Aidal/pull/16) · Aidal · 21 Dec
-- [pr-review-loop: resolve fixed Codex threads before merging](https://github.com/StepenkoAnatoli/SkillsMDs/pull/7) · SkillsMDs · 20 Dec
+- [tests: child programs turn lazy imports off first (Python 3.15); CI on 3.14 and 3.15; comparison: a fixed JSON depth bound (follow-up of #179)](https://github.com/StepenkoAnatoli/Holdshort/pull/291) · Holdshort · 23 Dec
+- [host\_execution keeps non-ASCII output under an ASCII locale; host\_watchdog prints the paths it was given](https://github.com/StepenkoAnatoli/Holdshort/pull/214) · Holdshort · 22 Dec
+- [fix(comparison): a damaged saved journal refuses before resume advances (#195 follow-up)](https://github.com/StepenkoAnatoli/Holdshort/pull/317) · Holdshort · 22 Dec
+- [tools: keep help text under python -OO](https://github.com/StepenkoAnatoli/Holdshort/pull/313) · Holdshort · 22 Dec
+- [strict canary: probe after a workflow change by carrying main's workflow files; base and cleanup fixes](https://github.com/StepenkoAnatoli/Holdshort/pull/320) · Holdshort · 22 Dec
+- [claude-code host: structural Gate 3 contracts (host-policy-10) and a Gate 1 credential scan](https://github.com/StepenkoAnatoli/Holdshort/pull/193) · Holdshort · 22 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
