@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 654 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 665 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
 <a href="https://github.com/StepenkoAnatoli/TrainBarbaricWay"><img src="assets/continue-1.svg" width="200" alt="TrainBarbaricWay: I want to come up with a way to train my model to 1B and more with cost efficient way instead of spending the millions that I don&#39;t have on GPU power."></a>
-<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-2.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-3.svg" width="200" alt="Aidal: Perfect world?"></a>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-4.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-2.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-3.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-4.svg" width="200" alt="Aidal: Perfect world?"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [tests: child programs turn lazy imports off first (Python 3.15); CI on 3.14 and 3.15; comparison: a fixed JSON depth bound (follow-up of #179)](https://github.com/StepenkoAnatoli/Holdshort/pull/291) · Holdshort · 23 Dec
-- [host\_execution keeps non-ASCII output under an ASCII locale; host\_watchdog prints the paths it was given](https://github.com/StepenkoAnatoli/Holdshort/pull/214) · Holdshort · 22 Dec
-- [fix(comparison): a damaged saved journal refuses before resume advances (#195 follow-up)](https://github.com/StepenkoAnatoli/Holdshort/pull/317) · Holdshort · 22 Dec
-- [tools: keep help text under python -OO](https://github.com/StepenkoAnatoli/Holdshort/pull/313) · Holdshort · 22 Dec
-- [strict canary: probe after a workflow change by carrying main's workflow files; base and cleanup fixes](https://github.com/StepenkoAnatoli/Holdshort/pull/320) · Holdshort · 22 Dec
-- [claude-code host: structural Gate 3 contracts (host-policy-10) and a Gate 1 credential scan](https://github.com/StepenkoAnatoli/Holdshort/pull/193) · Holdshort · 22 Dec
+- [v9-C: add Taskmaster-1 and MultiWOZ 2.2 as pending English sources](https://github.com/StepenkoAnatoli/Aidal/pull/30) · Aidal · 23 Dec
+- [v9: approval, data gate, English-first v9-C data, and the review fixes](https://github.com/StepenkoAnatoli/Aidal/pull/29) · Aidal · 23 Dec
+- [grok grader: sandboxed calibration grader, task sets, validator; review fixes (#186 part B)](https://github.com/StepenkoAnatoli/Holdshort/pull/188) · Holdshort · 23 Dec
+- [Keep only the Aidal model in this repository (merge last, after #26)](https://github.com/StepenkoAnatoli/Aidal/pull/28) · Aidal · 23 Dec
+- [Rename AIdealAI to Aidal everywhere (merge last)](https://github.com/StepenkoAnatoli/Aidal/pull/26) · Aidal · 23 Dec
+- [Security and app fixes from the whole-repo review](https://github.com/StepenkoAnatoli/Aidal/pull/25) · Aidal · 23 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
