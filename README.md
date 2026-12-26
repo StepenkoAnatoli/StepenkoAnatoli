@@ -1,12 +1,12 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 668 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 672 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-1.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-2.svg" width="200" alt="Aidal: Perfect world?"></a>
-<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-3.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-1.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-2.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-3.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
 <a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-4.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
 </p>
 
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
+- [Grok and Claude hosts: gated dispatcher, sandboxed grader, evidence; merged with main](https://github.com/StepenkoAnatoli/Holdshort/pull/190) · Holdshort · 26 Dec
+- [check\_provenance: judge what merging the branch changes in the base](https://github.com/StepenkoAnatoli/Holdshort/pull/347) · Holdshort · 25 Dec
+- [Worker, provenance, canary and setup tools: fix what an independent review found](https://github.com/StepenkoAnatoli/Holdshort/pull/344) · Holdshort · 25 Dec
+- [Claude Code adapter: fix the router findings of the f926e30e review](https://github.com/StepenkoAnatoli/Holdshort/pull/345) · Holdshort · 25 Dec
 - [Credential check prints no part of a secret; R15's pid test no longer refuses honest commits](https://github.com/StepenkoAnatoli/Holdshort/pull/329) · Holdshort · 24 Dec
 - [hosts: route Claude profiles straight to Anthropic's API, Grok via OpenRouter (offline-tested)](https://github.com/StepenkoAnatoli/Holdshort/pull/192) · Holdshort · 24 Dec
-- [docs: Grok / OpenRouter evidence pack (#186 part C)](https://github.com/StepenkoAnatoli/Holdshort/pull/189) · Holdshort · 24 Dec
-- [v9-C: add Taskmaster-1 and MultiWOZ 2.2 as pending English sources](https://github.com/StepenkoAnatoli/Aidal/pull/30) · Aidal · 23 Dec
-- [v9: approval, data gate, English-first v9-C data, and the review fixes](https://github.com/StepenkoAnatoli/Aidal/pull/29) · Aidal · 23 Dec
-- [grok grader: sandboxed calibration grader, task sets, validator; review fixes (#186 part B)](https://github.com/StepenkoAnatoli/Holdshort/pull/188) · Holdshort · 23 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
