@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 672 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 675 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-1.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-1.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
 <a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-2.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-3.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-4.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
+<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-3.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-4.svg" width="200" alt="Aidal: Perfect world?"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
+- [Money records say what happened; checks no longer pass on nothing](https://github.com/StepenkoAnatoli/Holdshort/pull/346) · Holdshort · 26 Dec
+- [Baseline: the 13 unproven credentials are revoked](https://github.com/StepenkoAnatoli/Holdshort/pull/349) · Holdshort · 26 Dec
+- [Secrets scan and redaction know the common key types; baseline rows expire; skills drop the MIT line](https://github.com/StepenkoAnatoli/Holdshort/pull/348) · Holdshort · 26 Dec
 - [Grok and Claude hosts: gated dispatcher, sandboxed grader, evidence; merged with main](https://github.com/StepenkoAnatoli/Holdshort/pull/190) · Holdshort · 26 Dec
 - [check\_provenance: judge what merging the branch changes in the base](https://github.com/StepenkoAnatoli/Holdshort/pull/347) · Holdshort · 25 Dec
 - [Worker, provenance, canary and setup tools: fix what an independent review found](https://github.com/StepenkoAnatoli/Holdshort/pull/344) · Holdshort · 25 Dec
-- [Claude Code adapter: fix the router findings of the f926e30e review](https://github.com/StepenkoAnatoli/Holdshort/pull/345) · Holdshort · 25 Dec
-- [Credential check prints no part of a secret; R15's pid test no longer refuses honest commits](https://github.com/StepenkoAnatoli/Holdshort/pull/329) · Holdshort · 24 Dec
-- [hosts: route Claude profiles straight to Anthropic's API, Grok via OpenRouter (offline-tested)](https://github.com/StepenkoAnatoli/Holdshort/pull/192) · Holdshort · 24 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
