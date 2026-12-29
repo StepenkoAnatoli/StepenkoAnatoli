@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 695 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 716 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-1.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/VideoStar"><img src="assets/continue-1.svg" width="200" alt="VideoStar: Plans, scores and finishes short films"></a>
 <a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-2.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/SkillsMDs"><img src="assets/continue-3.svg" width="200" alt="SkillsMDs: My skill prompts for coding agents"></a>
-<a href="https://github.com/StepenkoAnatoli/TrainBarbaricWay"><img src="assets/continue-4.svg" width="200" alt="TrainBarbaricWay: I want to come up with a way to train my model to 1B and more with cost efficient way instead of spending the millions that I don&#39;t have on GPU power."></a>
+<a href="https://github.com/StepenkoAnatoli/Break-Test-Skill"><img src="assets/continue-3.svg" width="200" alt="Break-Test-Skill: Finds how a build or test suite breaks"></a>
+<a href="https://github.com/StepenkoAnatoli/Fetchproof"><img src="assets/continue-4.svg" width="200" alt="Fetchproof: Research first, build second"></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [Grok grader: a date crosses with its zone and fold; the real reason why a Python in /tmp is refused](https://github.com/StepenkoAnatoli/Holdshort/pull/358) · Holdshort · 27 Dec
-- [The release-evidence tool is removed](https://github.com/StepenkoAnatoli/Fetchproof/pull/446) · Fetchproof · 27 Dec
-- [Scan a store again that changed during the scan, and keep each report line one line](https://github.com/StepenkoAnatoli/Holdshort/pull/360) · Holdshort · 27 Dec
-- [Say what could not be read, and leave another registry's worker alone](https://github.com/StepenkoAnatoli/Holdshort/pull/359) · Holdshort · 27 Dec
-- [Gate and CI follow-ups: skipped steps, sandbox limits, review\_evidence tests](https://github.com/StepenkoAnatoli/Holdshort/pull/356) · Holdshort · 27 Dec
-- [Watchdog follow-ups: a lost report, an unkilled tree, and test prerequisites](https://github.com/StepenkoAnatoli/Holdshort/pull/357) · Holdshort · 27 Dec
+- [The current break-test skill, with a README and quick start to match](https://github.com/StepenkoAnatoli/Break-Test-Skill/pull/3) · Break-Test-Skill · 29 Dec
+- [grok calibration: restore the lost private tasks, 14 with new hidden tests](https://github.com/StepenkoAnatoli/Holdshort/pull/368) · Holdshort · 29 Dec
+- [chore(doctor): remove the unused private helper safeRead](https://github.com/StepenkoAnatoli/Fetchproof/pull/453) · Fetchproof · 29 Dec
+- [feat: give the Anthropic account its own limits, $45 stop-at and $50 hard cap](https://github.com/StepenkoAnatoli/Holdshort/pull/367) · Holdshort · 29 Dec
+- [A first refused commit with no account, one screen for agents, and a collection killed at each of its writes](https://github.com/StepenkoAnatoli/Fetchproof/pull/450) · Fetchproof · 29 Dec
+- [V49: realistic films](https://github.com/StepenkoAnatoli/VideoStar/pull/43) · VideoStar · 29 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
