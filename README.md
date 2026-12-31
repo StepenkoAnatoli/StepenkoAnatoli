@@ -1,13 +1,13 @@
 <!-- streaming:start -->
-<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 29 public repos · Python · ★ 10 · 730 merged PRs"></a>
+<a href="https://github.com/StepenkoAnatoli?tab=repositories"><img src="assets/now-streaming.svg" width="840" alt="Now streaming: Anatoli Stepenko. 33 public repos · Python · ★ 11 · 739 merged PRs"></a>
 
 **Continue building** · most recently updated
 
 <p>
-<a href="https://github.com/StepenkoAnatoli/Holdshort"><img src="assets/continue-1.svg" width="200" alt="Holdshort: Picks the right model for each coding task"></a>
-<a href="https://github.com/StepenkoAnatoli/Fetchproof"><img src="assets/continue-2.svg" width="200" alt="Fetchproof: Research first, build second"></a>
+<a href="https://github.com/StepenkoAnatoli/TrialFuse"><img src="assets/continue-1.svg" width="200" alt="TrialFuse: Set kill criteria before you build. Get a KEEP / DROP verdict before a project drags on."></a>
+<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-2.svg" width="200" alt="Aidal: Perfect world?"></a>
 <a href="https://github.com/StepenkoAnatoli/TrainBarbaricWay"><img src="assets/continue-3.svg" width="200" alt="TrainBarbaricWay: I want to come up with a way to train my model to 1B and more with cost efficient way instead of spending the millions that I don&#39;t have on GPU power."></a>
-<a href="https://github.com/StepenkoAnatoli/Aidal"><img src="assets/continue-4.svg" width="200" alt="Aidal: Perfect world?"></a>
+<a href="https://github.com/StepenkoAnatoli/AI-Security"><img src="assets/continue-4.svg" width="200" alt="AI-Security: Security for AI agent."></a>
 </p>
 
 **Top on GitHub** · ranked by stars
@@ -39,12 +39,12 @@ A few projects stay private while I build them.
 ### Recently merged
 
 <!-- merged-prs:start -->
-- [Work taken up again looks whether its pages changed](https://github.com/StepenkoAnatoli/Fetchproof/pull/456) · Fetchproof · 29 Dec
-- [V49 anime: a film that makes sense](https://github.com/StepenkoAnatoli/VideoStar/pull/45) · VideoStar · 29 Dec
-- [V49 without Modal: a free Kaggle notebook, or your own card](https://github.com/StepenkoAnatoli/VideoStar/pull/44) · VideoStar · 29 Dec
-- [V49: the anime section](https://github.com/StepenkoAnatoli/VideoStar/pull/42) · VideoStar · 29 Dec
-- [The routing report on the six Claude runs, checked by the gate](https://github.com/StepenkoAnatoli/Holdshort/pull/373) · Holdshort · 29 Dec
-- [Claude calibration: evidence of the six runs under protocol version 2](https://github.com/StepenkoAnatoli/Holdshort/pull/372) · Holdshort · 29 Dec
+- [Release TrialFuse 0.2.1 on npm](https://github.com/StepenkoAnatoli/TrialFuse/pull/8) · TrialFuse · 30 Dec
+- [Document 50 real Blood contribution decisions](https://github.com/StepenkoAnatoli/TrialFuse/pull/6) · TrialFuse · 30 Dec
+- [Fix problems met in real use, and report fifty scored trials](https://github.com/StepenkoAnatoli/TrialFuse/pull/5) · TrialFuse · 30 Dec
+- [Adopt TrialFuse across the package, CLI, documentation and README banner](https://github.com/StepenkoAnatoli/TrialFuse/pull/7) · TrialFuse · 30 Dec
+- [Show exact guardrail comparisons and preserve historical reasons](https://github.com/StepenkoAnatoli/TrialFuse/pull/4) · TrialFuse · 30 Dec
+- [Reject ambiguous CLI arguments and test supported platforms](https://github.com/StepenkoAnatoli/TrialFuse/pull/3) · TrialFuse · 30 Dec
 <!-- merged-prs:end -->
 
 ### Work with me
